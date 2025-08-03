@@ -1,0 +1,9 @@
+/home/sarumo/Документы/Labs/Programming Basics/Lab 3/labwork3-SarumoBNK/CMakeFiles/MyProject.dir
+/home/sarumo/Документы/Labs/Programming Basics/Lab 3/labwork3-SarumoBNK/CMakeFiles/edit_cache.dir
+/home/sarumo/Документы/Labs/Programming Basics/Lab 3/labwork3-SarumoBNK/CMakeFiles/rebuild_cache.dir
+/home/sarumo/Документы/Labs/Programming Basics/Lab 3/labwork3-SarumoBNK/ImGui/CMakeFiles/ImGui.dir
+/home/sarumo/Документы/Labs/Programming Basics/Lab 3/labwork3-SarumoBNK/ImGui/CMakeFiles/edit_cache.dir
+/home/sarumo/Документы/Labs/Programming Basics/Lab 3/labwork3-SarumoBNK/ImGui/CMakeFiles/rebuild_cache.dir
+/home/sarumo/Документы/Labs/Programming Basics/Lab 3/labwork3-SarumoBNK/lib/CMakeFiles/genheap_lib.dir
+/home/sarumo/Документы/Labs/Programming Basics/Lab 3/labwork3-SarumoBNK/lib/CMakeFiles/edit_cache.dir
+/home/sarumo/Документы/Labs/Programming Basics/Lab 3/labwork3-SarumoBNK/lib/CMakeFiles/rebuild_cache.dir
